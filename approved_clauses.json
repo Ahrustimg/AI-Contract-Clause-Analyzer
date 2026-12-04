@@ -1,0 +1,68 @@
+[
+  {
+    "id": "STD-IND-01",
+    "category": "Indemnification",
+    "title": "Standard Mutual & Capped Indemnification",
+    "text": "Vendor shall indemnify, defend, and hold harmless Client against direct third-party claims, damages, and reasonable legal fees arising solely from Vendor's gross negligence, willful misconduct, or breach of confidentiality, subject to the Limitation of Liability cap in Section 8.",
+    "key_protections": [
+      "Restricted to third-party claims only",
+      "Requires gross negligence or willful misconduct",
+      "Subject to overall Limitation of Liability cap"
+    ]
+  },
+  {
+    "id": "STD-LOL-02",
+    "category": "Limitation of Liability",
+    "title": "12-Month Fee Cap & Consequential Damages Exclusion",
+    "text": "IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES. EXCEPT FOR BREACHES OF CONFIDENTIALITY, EACH PARTY'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE TOTAL FEES PAID OR PAYABLE BY CLIENT IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM.",
+    "key_protections": [
+      "Mutual exclusion of indirect/consequential damages",
+      "Hard aggregate cap equal to 12 months of fees",
+      "Narrowly defined carve-outs"
+    ]
+  },
+  {
+    "id": "STD-TER-03",
+    "category": "Termination",
+    "title": "Termination for Convenience & Cause with Cure Period",
+    "text": "Either party may terminate this Agreement for convenience upon thirty (30) days' prior written notice. Either party may terminate immediately upon written notice if the other party commits a material breach and fails to cure such breach within fifteen (15) days of receiving written notice.",
+    "key_protections": [
+      "Mutual 30-day termination for convenience",
+      "15-day cure period before termination for breach",
+      "No early termination penalties"
+    ]
+  },
+  {
+    "id": "STD-CON-04",
+    "category": "Confidentiality",
+    "title": "Standard 3-Year Mutual NDA Clause",
+    "text": "The Receiving Party shall protect Confidential Information using the same degree of care it uses to protect its own confidential information, but no less than reasonable care, for a period of three (3) years following the expiration or termination of this Agreement.",
+    "key_protections": [
+      "Reasonable care standard (avoids strict liability)",
+      "Defined 3-year survival period post-termination",
+      "Mutual obligations"
+    ]
+  },
+  {
+    "id": "STD-IP-05",
+    "category": "Intellectual Property",
+    "title": "Pre-Existing IP Retention & Deliverable License",
+    "text": "Each party retains all right, title, and interest in its Pre-Existing Intellectual Property. Upon full payment of all undisputed fees, Vendor grants Client a non-exclusive, worldwide, perpetual license to use the Deliverables solely for Client's internal business purposes.",
+    "key_protections": [
+      "Vendor retains background/pre-existing IP",
+      "License transfers only upon full payment",
+      "Scope limited to internal business use"
+    ]
+  },
+  {
+    "id": "STD-PAY-06",
+    "category": "Payment Terms",
+    "title": "Net 30 Invoicing & Late Fee Cap",
+    "text": "Client shall pay all undisputed invoices within thirty (30) days of receipt. Late payments shall accrue interest at the lesser of 1.0% per month or the maximum rate permitted by law. Client must notify Vendor of any disputed amounts within fifteen (15) days of invoice receipt.",
+    "key_protections": [
+      "Standard Net 30 payment window",
+      "Disputed amounts excluded from default",
+      "Capped late interest rate"
+    ]
+  }
+]
